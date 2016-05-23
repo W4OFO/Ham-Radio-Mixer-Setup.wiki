@@ -8,7 +8,7 @@ This configuration allows multiple headset to communicate through an audio mixer
 
 
 
-**Quick References**
+**Quick References:**
 
 [802 Mixer - Connection Diagram](https://docs.google.com/drawings/d/1HfgHQ9L3itjT3kuChh1d-OAd3XTuuuZ7aI8am348opQ/edit?usp=sharing)
 
