@@ -9,7 +9,7 @@ This configuration allows multiple headsets to communicate through an audio mixe
 
 Continue scrolling or use this links below for documents formatted for printing:
 
-[Overview.pdf](https://github.com/W4OFO/Ham-Radio-Mixer-Setup/raw/master/HR%20Mixer%20Headset%20Setup%20-%20Overview%20-%20802%20Mixer.pdf)
+[Overview.pdf (Print Landscape, Scale to Fit)](https://github.com/W4OFO/Ham-Radio-Mixer-Setup/raw/master/HR%20Mixer%20Headset%20Setup%20-%20Overview%20-%20802%20Mixer.pdf)
 
 [How to Use.pdf -FRONT-](https://github.com/W4OFO/Ham-Radio-Mixer-Setup/raw/master/Ham%20Radio%20Mixer%20Headset%20Setup%20-%20How%20to%20Use%20-%20802%20Mixer.pdf)
 
