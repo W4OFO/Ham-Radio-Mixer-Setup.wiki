@@ -1,7 +1,7 @@
 Welcome to the Ham-Radio-Mixer-Setup wiki!
 
 
-This configuration allows multiple headsets to communicate through an audio mixer while allowing one operator to send only their voice over the radio. This is helpful for training how to listen for stations, practicing tuning with an experienced operator, or running two operator contest stations.  One of our club members has used this configuration at field day for a few years with great success.  It has been documented for others.
+This configuration allows multiple headsets to communicate through an audio mixer while allowing one operator to send only their voice over the radio. This is helpful for training how to listen for stations, practicing tuning with an experienced operator, or running two operator contest stations.  One of our club members has used this configuration at field day for a few years with great success.  It has been documented here for others.
 
 
 ![Overview](https://raw.githubusercontent.com/W4OFO/Ham-Radio-Mixer-Setup/master/HR%20Mixer%20Headset%20Setup%20-%20Overview%20-%20802%20Mixer.png)
