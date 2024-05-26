@@ -27,5 +27,3 @@ Continue scrolling or use this links below for documents formatted for printing:
 
 Links work in the pdf.  There are also headsets listed to look out for when purchasing that are not recommended.
 [Equipment Inventory List.pdf](https://github.com/W4OFO/Ham-Radio-Mixer-Setup/raw/master/Ham%20Radio%20Mixer%20Headset%20Setup%20-%20Equipment%20Inventory%20List%20-%20Required%20Items.pdf)
-
-![CC](http://www.scientiamobile.com/page/wp-content/uploads/2014/09/Creative-Commons-cc-by-nc-sa-300x104.png)
